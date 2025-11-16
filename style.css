@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+}
+body {
+  box-sizing: border-box;
+}
+Header {
+  text-align: center;
+  padding: 25px;
+  background-color: beige;
+  margin: 10px;
+}
+aside {
+  width: 20%;
+  padding: 10px 10px;
+  float: left;
+}
+
+section {
+  width: 40%;
+  padding: 10px;
+  float: left;
+}
+article {
+  width: 30%;
+  padding: 10px;
+  float: left;
+}
+h2 {
+  margin-bottom: 15px;
+}
+p {
+  margin-bottom: 10px;
+}
+footer {
+  clear: both;
+  text-align: center;
+  padding: 25px;
+  background-color: rgb(166, 194, 194);
+}
+
+@media screen and (max-width: 600px) {
+  aside,
+  section,
+  article {
+    width: 100%;
+  }
+}
